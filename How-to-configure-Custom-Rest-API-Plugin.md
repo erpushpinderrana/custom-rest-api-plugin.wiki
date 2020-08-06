@@ -1,1 +1,0 @@
-How to configure Custom Rest API Plugin
